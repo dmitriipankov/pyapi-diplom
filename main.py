@@ -63,8 +63,7 @@ def main():
     if upload >= 300:
         print('Файл не выгружен')
         sys.exit(1)
-
-    # ждем пока выгрузиться файл и после запрашиваем данные по нему 
+ 
     time.sleep(1)
     data = YD_client.get_file_metadata(file_name)
 

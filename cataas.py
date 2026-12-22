@@ -34,3 +34,4 @@ class Cataas:
             'image_url': image_url,
             'file_name': file_name
         }
+    
